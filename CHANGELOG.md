@@ -60,7 +60,7 @@ Shared rules that were copied into every skill (83% of all text in v1) now live 
 ### Testing
 - **Held-out tests:** every skill answered at least one new task. A separate agent wrote each answer using only the built skill. An independent grader then marked it against hidden criteria, with "partly met" counted as a fail.
 - **Fixes:** failures were fixed and retested until all 64 passed.
-- **Results:** in `evals/`, including the mistakes found along the way.
+- **Results:** Detailed evaluation records are maintained privately.
 
 ### Removed
 - License gate and fingerprint checks (see License).
