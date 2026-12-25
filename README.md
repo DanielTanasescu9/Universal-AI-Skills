@@ -173,7 +173,6 @@ shared/                     # files added to skills at build time: STANDARDS.md 
                             #   LICENSE, NOTICE, AI_RUNTIME_COMPATIBILITY.md, shared scripts
 tools/                      # check.py (lint), build.py (reproducible zips), verify.py (checksums)
 docs/                       # OVERLAP_MAP.md (which skill to use when two could apply)
-evals/                      # held-out test cases, hidden criteria, answers and grading for every skill
 ```
 
 Shared files are added when the skills are built, so a few links inside `skills/<name>/SKILL.md` (such as `references/standards.md`) work in the zips, not when browsing this repository. To build yourself: `pip install pyyaml`, then `python tools/build.py`.
@@ -288,7 +287,7 @@ A full match proves that the published zips contain exactly the source in this r
 
 Every skill was rewritten for v2 and tested before release:
 
-- **Held-out tests:** each of the 64 skills answered at least one new, realistic task it had never seen. A separate agent that saw only the built skill wrote the answer. An independent grader then marked it against hidden criteria, with "partly met" counted as a fail, and recomputed every number. Skills that failed were fixed and tested again until they passed. All cases, criteria, answers and grades are in [`evals/`](https://github.com/DanielTanasescu9/Universal-AI-Skills/tree/main/evals).
+- **Held-out tests:** All 64 skills underwent structured evaluation using realistic tasks, independent grading, and predefined acceptance criteria. Identified failures were corrected and retested before release. Detailed evaluation records are maintained privately for ongoing development and quality assurance.
 - **Routing test:** 202 realistic requests were run to check that the right skill gets picked; the 3 that went to the wrong skill were fixed and retested.
 - **Facts and scripts:** time-sensitive facts (for example EU AI Act dates, OKF 0.3 rules, WCAG 2.2 thresholds) were checked against official sources in December 2026, and every bundled script was tested against reference values.
 
