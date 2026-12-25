@@ -1,0 +1,4 @@
+interface:
+  display_name: GitHub MCP
+  short_description: GitHub MCP setup and repo operations with least privilege, approvals
+    and verified results

@@ -1,0 +1,4 @@
+interface:
+  display_name: Independent Code Auditor
+  short_description: Finds real defects across a codebase with file-and-line evidence
+    and reproduction steps

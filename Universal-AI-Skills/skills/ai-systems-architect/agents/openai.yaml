@@ -1,0 +1,3 @@
+interface:
+  display_name: AI Systems Architect
+  short_description: Designs AI apps, RAG and agents with permission filtering, tool controls, limits and evals

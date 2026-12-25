@@ -1,0 +1,3 @@
+interface:
+  display_name: Project Recovery Architect
+  short_description: 'Recovers broken or stalled projects: preserve, find last good, triage, recover in checkpoints'

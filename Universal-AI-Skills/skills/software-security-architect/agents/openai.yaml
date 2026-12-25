@@ -1,0 +1,4 @@
+interface:
+  display_name: Software Security Architect
+  short_description: Defensive threat model, auth, tenant isolation, secrets and
+    abuse controls with an access matrix and retest plan

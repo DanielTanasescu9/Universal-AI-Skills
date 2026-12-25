@@ -1,0 +1,71 @@
+{
+  "_comment": "Files copied from shared/ into skills at build time. 'all' goes into every skill; 'per_skill' only into the named skills. Edit the master copy in shared/, never the built copy.",
+  "all": [
+    {
+      "src": "shared/STANDARDS.md",
+      "dest": "references/standards.md"
+    },
+    {
+      "src": "shared/LICENSE",
+      "dest": "LICENSE"
+    },
+    {
+      "src": "shared/NOTICE",
+      "dest": "NOTICE"
+    },
+    {
+      "src": "shared/AI_RUNTIME_COMPATIBILITY.md",
+      "dest": "AI_RUNTIME_COMPATIBILITY.md"
+    }
+  ],
+  "per_skill": {
+    "okf": [
+      {
+        "src": "shared/scripts/bundle_tool.py",
+        "dest": "scripts/bundle_tool.py"
+      }
+    ],
+    "validate": [
+      {
+        "src": "shared/scripts/bundle_tool.py",
+        "dest": "scripts/bundle_tool.py"
+      }
+    ],
+    "visualize": [
+      {
+        "src": "shared/scripts/bundle_tool.py",
+        "dest": "scripts/bundle_tool.py"
+      }
+    ],
+    "k12-lesson-planning": [
+      {
+        "src": "shared/scripts/lesson_render.py",
+        "dest": "scripts/render.py"
+      }
+    ],
+    "k12-lesson-differentiation": [
+      {
+        "src": "shared/scripts/lesson_render.py",
+        "dest": "scripts/render.py"
+      }
+    ],
+    "elite-web-design-architect": [
+      {
+        "src": "shared/scripts/contrast_check.py",
+        "dest": "scripts/contrast_check.py"
+      }
+    ],
+    "advanced-ux-ui-architect": [
+      {
+        "src": "shared/scripts/contrast_check.py",
+        "dest": "scripts/contrast_check.py"
+      }
+    ],
+    "professional-design-critic": [
+      {
+        "src": "shared/scripts/contrast_check.py",
+        "dest": "scripts/contrast_check.py"
+      }
+    ]
+  }
+}

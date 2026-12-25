@@ -1,0 +1,3 @@
+interface:
+  display_name: Requirements Integrity Guardian
+  short_description: Catches dropped, stubbed or unapproved scope changes with a traceability matrix

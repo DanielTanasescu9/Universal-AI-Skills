@@ -1,0 +1,3 @@
+interface:
+  display_name: Computational Resource Optimizer
+  short_description: GPU and memory budgets for AI inference and training, with arithmetic and an estimator

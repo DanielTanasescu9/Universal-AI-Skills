@@ -1,0 +1,3 @@
+interface:
+  display_name: Customer Lifecycle Architect
+  short_description: Behavior-triggered lifecycle messages with send-time consent checks and safe sending

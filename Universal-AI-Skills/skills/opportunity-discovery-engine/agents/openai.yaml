@@ -1,0 +1,3 @@
+interface:
+  display_name: Opportunity Discovery Engine
+  short_description: Finds opportunities in what you already have, each with a payer, a path and a cheap test

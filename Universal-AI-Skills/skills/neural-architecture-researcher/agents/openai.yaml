@@ -1,0 +1,3 @@
+interface:
+  display_name: Neural Architecture Researcher
+  short_description: Model geometry, parameter accounting and fair, matched-budget architecture experiments

@@ -1,0 +1,3 @@
+interface:
+  display_name: LLM Training Engineer
+  short_description: 'Fine-tuning and training runs: data rights, chat templates, budgets, full checkpoints, real evals'

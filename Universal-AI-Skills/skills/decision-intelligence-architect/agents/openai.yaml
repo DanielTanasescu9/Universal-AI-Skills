@@ -1,0 +1,3 @@
+interface:
+  display_name: Decision Intelligence Architect
+  short_description: 'Chooses between options: constraints first, sensitivity, reversibility and a reversible first step'

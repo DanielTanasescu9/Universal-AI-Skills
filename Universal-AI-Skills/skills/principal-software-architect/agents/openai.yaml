@@ -1,0 +1,3 @@
+interface:
+  display_name: Principal Software Architect
+  short_description: Architecture decisions sized to the problem, with quality scenarios, contracts and ADRs

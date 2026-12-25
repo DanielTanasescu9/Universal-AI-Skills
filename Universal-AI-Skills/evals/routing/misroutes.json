@@ -1,0 +1,26 @@
+[
+ {
+  "id": "Q33",
+  "expected": "monetization-and-pricing-strategist",
+  "kind": "pilot",
+  "got": "business-model-architect",
+  "reason": "subscription vs one-time model choice in principle",
+  "prompt": "Should this be a subscription or a one-time purchase?"
+ },
+ {
+  "id": "Q168",
+  "expected": "business-model-architect",
+  "kind": "typical",
+  "got": "monetization-and-pricing-strategist",
+  "reason": "value metric and plan structure (per-seat vs usage vs one-time)",
+  "prompt": "Should my developer tool be per-seat subscription, usage-based, or a one-time license plus paid support? Compare how each would work for us."
+ },
+ {
+  "id": "Q200",
+  "expected": "independent-code-auditor",
+  "kind": "pilot",
+  "got": "independent-qa-engineer",
+  "reason": "check feature actually works by testing it",
+  "prompt": "Check if the checkout feature is actually finished."
+ }
+]

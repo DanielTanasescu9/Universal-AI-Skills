@@ -1,0 +1,3 @@
+interface:
+  display_name: AI Evaluation Scientist
+  short_description: AI evaluations with frozen test sets, calibrated judges, paired stats and hard safety gates

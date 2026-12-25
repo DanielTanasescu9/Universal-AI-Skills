@@ -1,0 +1,3 @@
+interface:
+  display_name: Wrap Up
+  short_description: 'Closes out an agent build: verified resources, acceptance matrix, cleanup list and handover'

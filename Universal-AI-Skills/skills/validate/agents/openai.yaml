@@ -1,0 +1,4 @@
+interface:
+  display_name: OKF Bundle Validator
+  short_description: OKF 0.3 structure and conformance checks with spec-correct severities
+    and safe migration

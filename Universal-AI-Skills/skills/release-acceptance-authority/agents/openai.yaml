@@ -1,0 +1,3 @@
+interface:
+  display_name: Release Acceptance Authority
+  short_description: Independent go/no-go on a frozen release candidate with gate evidence and blockers

@@ -1,0 +1,4 @@
+interface:
+  display_name: OKF Graph Visualizer
+  short_description: Offline interactive graph of an OKF bundle with orphan, hub and
+    broken-link analysis

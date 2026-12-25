@@ -1,0 +1,4 @@
+interface:
+  display_name: Database Architecture Expert
+  short_description: Schemas, constraints, RLS, concurrency-safe writes, indexes and
+    zero-downtime migrations (PostgreSQL/Supabase)

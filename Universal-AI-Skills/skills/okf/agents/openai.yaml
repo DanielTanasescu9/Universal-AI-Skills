@@ -1,0 +1,4 @@
+interface:
+  display_name: OKF Bundle Author
+  short_description: One-concept-per-file OKF 0.3 bundles with sourced facts, indexes,
+    change log and checks

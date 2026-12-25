@@ -1,0 +1,4 @@
+interface:
+  display_name: Experimental Design Scientist
+  short_description: Falsifiable, pre-planned experiments with sample size, SRM checks
+    and decision thresholds

@@ -1,0 +1,3 @@
+interface:
+  display_name: Technical Debt Investigator
+  short_description: Debt register with hotspots, dependency status, proven reachability and safe refactor steps
